@@ -11,6 +11,7 @@ import Careers from './pages/Careers';
 import Lenis from 'lenis';
 import { VscLoading } from 'react-icons/vsc';
 import NavigationLoader from './components/NavigationLoader';
+import TermsAndConditions from './pages/TermsAndConditions';
 
 const About_Us = lazy(() => import('./pages/About_Us'))
 const ProductDetails = lazy(() => import('./pages/ProductDetails'))
@@ -75,6 +76,7 @@ function App() {
         <Route path='/research' element={<Research />} />
         <Route path='/about_us' element={<About_Us />} />
         <Route path='/careers' element={<Careers />} />
+        <Route path='/termsandconditions' element={<TermsAndConditions />} />
       </Route>
       <Route path='*' element={<Navigate to={'/'} replace />} />
     </Routes>

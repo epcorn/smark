@@ -91,7 +91,7 @@ function Academy() {
               gap: 1,
             }}>
             <Typography
-              sx={{ lineHeight: 1.7, fontSize: "1.05rem", color: "#4A4642" }}>
+              sx={{ lineHeight: 1.7, fontSize: "1.05rem", color: "#4A4642" }} className="first-letter:float-left first-letter:mr-1 first-letter:text-6xl first-letter:leading-none first-letter:font-semibold">
               {data.header.para1}
             </Typography>
             <Typography

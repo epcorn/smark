@@ -154,7 +154,6 @@ function DesktopItem({ item, nested = false, flip = false }) {
               borderTop: nested ? undefined : `3px solid ${COLORS.primary}`,
               boxShadow: "0 8px 24px rgba(0,0,0,0.10)",
               top: nested ? -5 : "100%",
-              // `flip` opens menus toward the left so the last item never overflows the screen
               [flip ? "right" : "left"]: nested ? "100%" : 0,
             }}
           >
@@ -266,7 +265,7 @@ export default function NavigationHeader() {
             </Link>
 
             {/* Desktop navigation */}
-            <Box sx={{ display: { xs: "none", sm: "flex" }, alignItems: "center", gap: { sm: 0.5, md: 1 } }}>
+            <Box sx={{ display: { xs: "none", md: "flex" }, alignItems: "center", gap: { sm: 0.5, md: 1 } }}>
               {navItems.map((item, i) => (
                 <DesktopItem
                   key={item.href || item.label}
@@ -281,7 +280,7 @@ export default function NavigationHeader() {
               onClick={() => setMobileOpen(true)}
               aria-label="Open navigation menu"
               sx={{
-                display: { xs: "inline-flex", sm: "none" },
+                display: { xs: "inline-flex", md: "none" },
                 color: COLORS.text,
                 bgcolor: `${COLORS.primary}20`,
                 borderRadius: 2,

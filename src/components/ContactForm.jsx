@@ -2,6 +2,7 @@ import { Box, Button, MenuItem, styled, TextField, Typography } from '@mui/mater
 import { useState } from 'react';
 import { FaUpload } from 'react-icons/fa';
 import { MdSend } from 'react-icons/md';
+import { Link } from 'react-router-dom';
 
 const VisuallyHiddenInput = styled('input')({
   clipPath: 'inset(50%)',
@@ -17,6 +18,7 @@ const VisuallyHiddenInput = styled('input')({
 function ContactForm({ sendMail }) {
   const [change, setChange] = useState({ currentStatus: false, areaOfInterest: false });
   const [fileName, setFileName] = useState("");
+  const [terms, setTerms] = useState(false);
 
   const currStatus = [
     { value: "Student", label: "Student" },
@@ -139,6 +141,8 @@ function ContactForm({ sendMail }) {
           )}
         </Box>
 
+
+
         {/* File Upload Section spanning full width for better alignment */}
         <Box sx={{ gridColumn: { sm: "span 2" }, display: 'flex', flexDirection: 'column', gap: 1 }}>
           <Button
@@ -167,6 +171,11 @@ function ContactForm({ sendMail }) {
               Please upload your resume file.
             </Typography>
           )}
+        </Box>
+
+        <Box sx={{ display: 'flex', justifyContent: "start", gap: 2, alignItems: 'start', gridColumn: 'span 2', fontSize: '.8rem', }}>
+          <input id='terms' required type="checkbox" />
+          <label htmlFor="terms" className='w-full leading-none cursor-pointer'>I agree to the <Link to={'/termsandconditions'} className='underline underline-offset-1 text-blue-700 font-semibold '>Terms&Conditions</Link> and Privacy Policy, and consent to S Mark storing and processing my personal details and CV for recruitment and communication purposes.</label>
         </Box>
 
         {/* Submit Button */}

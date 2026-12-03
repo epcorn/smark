@@ -2,7 +2,7 @@ export const navItems = [
   { label: "Home", href: "/" },
   {
     label: "Services",
-    href: "", // Base services page if clicked directly
+    href: "", 
     children: [
       { label: "RIM (Rodent Management)", href: "/services/rim" },
       { label: "Infrastructure Audit", href: "/services/infrastructure-audit" },
@@ -11,10 +11,10 @@ export const navItems = [
   },
   {
     label: "Products",
-    href: "/products", // Base products page if clicked directly
+    href: "/products",
     children: [
       {
-        label: "Botanical Deterrent", // Fixed typo "Botonical" -> "Botanical"
+        label: "Botanical Deterrent",
         children: [
           {
             label: "Soto Ratrid",
