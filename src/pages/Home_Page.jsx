@@ -12,16 +12,13 @@ import HeroSlider from "../components/home/HeroSlider";
 
 import "swiper/css";
 
-
 const PRIMARY_CYAN = "#3DCED4";
 const ACCENT_GREEN = "#81D959";
 
-// Motion wrappers
 const MotionBox = motion.create(Box);
 const MotionTypo = motion.create(Typography);
 const MotionPaper = motion.create(Paper);
 
-// Animation Variants
 const containerStagger = {
   hidden: { opacity: 0 },
   visible: {
@@ -76,8 +73,6 @@ function Home_Page() {
         }}
       >
         <Container maxWidth="lg" sx={{ px: { xs: 2.5, sm: 4 }, pt: 5 }}>
-          {/* Who We Are Section */}
-
           <MotionBox
             component="section"
             variants={fadeInUp}

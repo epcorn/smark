@@ -12,6 +12,7 @@ import Lenis from 'lenis';
 import { VscLoading } from 'react-icons/vsc';
 import NavigationLoader from './components/NavigationLoader';
 import TermsAndConditions from './pages/TermsAndConditions';
+import ChristmasSnow from './components/festiveThemes/ChristmasSnow';
 
 const About_Us = lazy(() => import('./pages/About_Us'))
 const ProductDetails = lazy(() => import('./pages/ProductDetails'))
@@ -50,6 +51,7 @@ export function Layout() {
       <div className="sticky -top-7 z-50 transition-all duration-300 ease-in-out bg-white/90 backdrop-blur-md shadow-md">
         <NavigationBar />
       </div>
+      <ChristmasSnow />
 
       <main>
         <Suspense fallback={<PageLoader />}>
